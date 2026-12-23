@@ -5,20 +5,20 @@
 class Spirlctl < Formula
   desc "SPIRL CLI"
   homepage "https://www.spirl.com/"
-  version "0.37.0"
+  version "0.40.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://spirl-releases.s3.us-west-2.amazonaws.com/spirlctl/v0.37.0/spirlctl-v0.37.0-darwin-amd64.tar.gz"
-      sha256 "72a7867691a2c9ccd003729676f3d62de463fc4850f0cdf9a02c1cf27f93ccf7"
+      url "https://spirl-releases.s3.us-west-2.amazonaws.com/spirlctl/v0.40.0/spirlctl-v0.40.0-darwin-amd64.tar.gz"
+      sha256 "57f16b9dc9dbd015cc48f6cb925f34be5c4e4a85e5ebc5d2ab0fef42fad88ad0"
 
       def install
         bin.install "spirlctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://spirl-releases.s3.us-west-2.amazonaws.com/spirlctl/v0.37.0/spirlctl-v0.37.0-darwin-arm64.tar.gz"
-      sha256 "0cda9bab5792d1d2e732e1590ebb847607c647cba2fff872e9174e1a2bca6d54"
+      url "https://spirl-releases.s3.us-west-2.amazonaws.com/spirlctl/v0.40.0/spirlctl-v0.40.0-darwin-arm64.tar.gz"
+      sha256 "ff94430bf0bf8d6822f7e3884b0a3ec309b85acfd7f6efea63b8e6403952c453"
 
       def install
         bin.install "spirlctl"
@@ -28,15 +28,15 @@ class Spirlctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? and Hardware::CPU.is_64_bit?
-      url "https://spirl-releases.s3.us-west-2.amazonaws.com/spirlctl/v0.37.0/spirlctl-v0.37.0-linux-amd64.tar.gz"
-      sha256 "a8d295486daeb2a7d7e56c7fecc196734668f20fb79d1f6c09577c0b092aeb36"
+      url "https://spirl-releases.s3.us-west-2.amazonaws.com/spirlctl/v0.40.0/spirlctl-v0.40.0-linux-amd64.tar.gz"
+      sha256 "2a9b6d70286c7abe45af7ce972901bc4ac2ac08f4b7e878731aebf752338de19"
       def install
         bin.install "spirlctl"
       end
     end
     if Hardware::CPU.arm? and Hardware::CPU.is_64_bit?
-      url "https://spirl-releases.s3.us-west-2.amazonaws.com/spirlctl/v0.37.0/spirlctl-v0.37.0-linux-arm64.tar.gz"
-      sha256 "29292ae6b1d18a9fc3cbf3ebf6d277a97b69b9d6af3421efabf74c9e0effcbc4"
+      url "https://spirl-releases.s3.us-west-2.amazonaws.com/spirlctl/v0.40.0/spirlctl-v0.40.0-linux-arm64.tar.gz"
+      sha256 "88f4c968bcaf74e043f1dd85780a1969a8d4c498ea7221c2cf2c3300a249111c"
       def install
         bin.install "spirlctl"
       end
